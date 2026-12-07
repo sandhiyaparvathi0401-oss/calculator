@@ -19,53 +19,68 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 
 ## PROGRAM
 '''
-<html>
+
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <title>Calculator</title>
-    <script>
-        function Append(x) {
-            document.getElementById("display").value += x;
-        }
-
-        function equal() {
-            document.getElementById("display").value =
-                eval(document.getElementById("display").value);
-        }
-
-        function AC() {
-            document.getElementById("display").value = "";
-        }
-    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <input type="text" id="display" readonly>
-    <br><br>
-    <button onclick="Append('7')">7</button>
-    <button onclick="Append('8')">8</button>
-    <button onclick="Append('9')">9</button>
-    <button onclick="Append('+')">+</button>
-    <br><br>
-    <button onclick="Append('4')">4</button>
-    <button onclick="Append('5')">5</button>
-    <button onclick="Append('6')">6</button>
-    <button onclick="Append('-')">-</button>
-    <br><br>
-    <button onclick="Append('1')">1</button>
-    <button onclick="Append('2')">2</button>
-    <button onclick="Append('3')">3</button>
-    <button onclick="Append('*')">*</button>
-    <br><br>
-    <button onclick="Append('0')">0</button>
-    <button onclick="Append('/')">/</button>
-    <button onclick="equal()">=</button>
-    <button onclick="AC()">AC</button>
+
+    <main class="calculator">
+
+        <h1>Calculator</h1>
+
+        <div class="screen">
+            <div id="expression" class="expression"></div>
+            <input id="display" type="text" value="0"
+                   aria-label="Calculator display" readonly>
+        </div>
+
+        <div class="keys">
+
+            <button class="utility" data-action="clear">C</button>
+            <button class="utility" data-action="delete">DEL</button>
+            <button class="operator" data-value="÷">÷</button>
+            <button class="operator" data-value="×">×</button>
+
+            <button data-value="7">7</button>
+            <button data-value="8">8</button>
+            <button data-value="9">9</button>
+            <button class="operator" data-value="−">−</button>
+
+            <button data-value="4">4</button>
+            <button data-value="5">5</button>
+            <button data-value="6">6</button>
+            <button class="operator" data-value="+">+</button>
+
+            <button data-value="1">1</button>
+            <button data-value="2">2</button>
+            <button data-value="3">3</button>
+            <button class="equals" data-action="equals">=</button>
+
+            <button class="zero" data-value="0">0</button>
+            <button data-value=".">.</button>
+
+        </div>
+
+        <p id="message" class="message" role="status"></p>
+
+    </main>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
+
 '''
 
 
 ## OUTPUT
-<img width="417" height="331" alt="Screenshot 2026-12-07 212023" src="https://github.com/user-attachments/assets/1570220c-e2cc-48b0-839e-09a09b987bc9" />
+<img width="1125" height="720" alt="Screenshot 2026-12-07 213349" src="https://github.com/user-attachments/assets/a15b1a4b-8a2c-4173-9671-587339638ed1" />
 
 
 ## RESULT
