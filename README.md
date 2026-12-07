@@ -1,5 +1,5 @@
 # Ex.No:06 JavaScript Calculator
-## Date:
+## Date: 12-07-2026
 ## AIM
 
 To design and develop a simple calculator using HTML, CSS, and JavaScript to perform basic arithmetic operations such as addition, subtraction, multiplication, and division.
@@ -18,15 +18,55 @@ To design and develop a simple calculator using HTML, CSS, and JavaScript to per
 10. Test the calculator with different arithmetic operations.
 
 ## PROGRAM
+'''
+<html>
+<head>
+    <title>Calculator</title>
+    <script>
+        function Append(x) {
+            document.getElementById("display").value += x;
+        }
 
+        function equal() {
+            document.getElementById("display").value =
+                eval(document.getElementById("display").value);
+        }
+
+        function AC() {
+            document.getElementById("display").value = "";
+        }
+    </script>
+</head>
+<body>
+    <input type="text" id="display" readonly>
+    <br><br>
+    <button onclick="Append('7')">7</button>
+    <button onclick="Append('8')">8</button>
+    <button onclick="Append('9')">9</button>
+    <button onclick="Append('+')">+</button>
+    <br><br>
+    <button onclick="Append('4')">4</button>
+    <button onclick="Append('5')">5</button>
+    <button onclick="Append('6')">6</button>
+    <button onclick="Append('-')">-</button>
+    <br><br>
+    <button onclick="Append('1')">1</button>
+    <button onclick="Append('2')">2</button>
+    <button onclick="Append('3')">3</button>
+    <button onclick="Append('*')">*</button>
+    <br><br>
+    <button onclick="Append('0')">0</button>
+    <button onclick="Append('/')">/</button>
+    <button onclick="equal()">=</button>
+    <button onclick="AC()">AC</button>
+</body>
+</html>
+'''
 
 
 ## OUTPUT
+<img width="417" height="331" alt="Screenshot 2026-12-07 212023" src="https://github.com/user-attachments/assets/1570220c-e2cc-48b0-839e-09a09b987bc9" />
 
-
-## RESULT
-
-Thus, a JavaScript-based calculator was successfully designed and developed to perform basic arithmetic operations using HTML, CSS, and JavaScript.
 
 ## RESULT
 
